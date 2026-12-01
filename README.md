@@ -233,8 +233,6 @@ Contributed to **Hoppscotch**, a popular open-source API development platform: w
 
 ## 📊 GitHub & Problem-Solving Stats
 
-## 📊 GitHub & Problem-Solving Stats
-
 <div align="center">
 
 <!-- Row 1: GitHub stats + Streak -->
