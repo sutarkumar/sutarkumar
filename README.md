@@ -36,7 +36,7 @@
 
 <div align="center">
 
-## 👋 Hi, I'm Sutar
+## 👋 Hi Buddy, I'm Sutar
 
 **B.Tech IT student at KIET** who builds production-style web apps, APIs and automated cloud pipelines.
 If you need a developer who **understands your problem first** and ships clean, working software, let's talk.
