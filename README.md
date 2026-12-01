@@ -278,7 +278,7 @@ Contributed to **Hoppscotch**, a popular open-source API development platform: w
 
 ### Have an idea or a project? I'd love to hear about it.
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:sutarkumar001@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/sutar-kumar-78963931a/">
